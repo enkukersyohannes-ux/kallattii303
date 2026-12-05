@@ -1,0 +1,24 @@
+{
+  "d3f24ffc3635dd888ae2035f1186b3762ab34fc826594090c57351db74a2a572": {
+    "vaultId": "d3f24ffc3635dd888ae2035f1186b3762ab34fc826594090c57351db74a2a572",
+    "clientSalt": "0mWtCaY1aaD1ejxSQLvvoQ==",
+    "serverSalt": "ef3643dc7f983d2e553760b7c384738f",
+    "verifierHash": "32f94c8b723c43b6e42bd70b9be2b5e8b73f87706d03c2d46678e54f205b1d3d",
+    "createdAt": "2026-12-05T11:17:39.803Z",
+    "reports": [],
+    "encryptedContacts": null
+  },
+  "56b833da7c5bf8aae1a372aadf96da20879731c84ac2cfe4f66f5016ff84a557": {
+    "vaultId": "56b833da7c5bf8aae1a372aadf96da20879731c84ac2cfe4f66f5016ff84a557",
+    "clientSalt": "aos1y7fdi2qJYG7enb5klw==",
+    "serverSalt": "83d696a560514a2e128e721c3df40c71",
+    "verifierHash": "82521f957c02106ff003628584d686866b21f669193f583f8de11a2f1c3e90df",
+    "createdAt": "2026-12-05T11:27:17.278Z",
+    "reports": [],
+    "encryptedContacts": {
+      "iv": "cANg6LFoaF2E7+I2",
+      "ciphertext": "fqoC77mv4ny+52n46Sfa9qgpnpApKL47FuRM1nYoaFwmYAhlFME1yHwJyO7rWVjVMl1zE917P+Lj0RvtaCb/YyvggB8YyQqgiW8htk+YadUBeaE7hiyNat1G6y535sE34ncBq5qBzcB0CtYFswoy+Lv4tOmfz2iAf42q",
+      "updatedAt": "2026-12-05T11:28:55.165Z"
+    }
+  }
+}

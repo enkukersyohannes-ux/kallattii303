@@ -1,0 +1,24 @@
+[
+  {
+    "id": "11b160ae-5586-4df6-9c0e-60dd867c541d",
+    "createdAt": "2026-12-05T11:24:56.713Z",
+    "encryptedBlob": {
+      "iv": "qkYMLB3KcgHG35xw",
+      "tag": "scSRsfHgBXc8jHsoSiJ41w==",
+      "ciphertext": "w2lC2oGKz0DMvXFF+VkN6GxwHQydYLXmuoy/45tuAWoB/Ql1/I/9XIR8H7b7mI3zHn1EFoHWrOf5IoAvKXRSxoEc8oUZJTYybHh6//PVLi/TjEhydLukF14kUli2NHhA58IOjSc15TMirmo1c2Klp18/WDlYWvOvhR1pDGoV8ssJfpBsGvGVxXUl0vdjXXRltOZCdJJ2x17LXrqGHyOr08LWwNxdYa2nBZlNwIU="
+    },
+    "recipientId": "ewla-intake-desk-et",
+    "deliveryStatus": "stored_for_intake"
+  },
+  {
+    "id": "2a9017cb-0453-47de-b131-64dc044ffb80",
+    "createdAt": "2026-12-05T11:26:06.149Z",
+    "encryptedBlob": {
+      "iv": "tJJZwvLwDxjpwLgs",
+      "tag": "rBdLdUoD6YuTvcGuSCXakg==",
+      "ciphertext": "85bziUV9RudhQP6WsUK/ScKUvKbXdYG7ybY6d/Az759e7L/YRDBt9k3o2LSr549Rf5wHuVvDUIN1JYe6Q1PsROM2+1sY9SOjFU9C8svXPfMxB5HBzLIjLbGII8TcIjXEX0N32d+SJvH9kPcHccHWiLvsxo1CJKWXu5cUZJFIkgM8LVubdXYgyN7FMiywv83fbQFq+8sX6RaQdKA6FeeF2w6kaxfK2WyZDg=="
+    },
+    "recipientId": "ewla-intake-desk-et",
+    "deliveryStatus": "stored_for_intake"
+  }
+]

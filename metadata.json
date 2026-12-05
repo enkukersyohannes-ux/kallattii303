@@ -1,0 +1,6 @@
+{
+  "name": "Calendar",
+  "description": "An everyday Ethiopian and Gregorian calendar with holidays, fasting days, and personal daily notes.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
